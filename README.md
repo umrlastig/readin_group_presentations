@@ -15,6 +15,9 @@ If your presentation describes a precise scientific article, you can send us the
 
 ## Upcoming sessions
 
+### 20/11/2025
+* Daphné Tuncer, *Méthodes issues du web sémantique pour la gestion de système cyber-physiques couplés (ex: bâtiments connectés, infrastructure de recharge pour la mobilité électrique*
+
 ### 19/06/2025 (C307)
 * Corentin Gautier, *Representation of Urban Data Through a Tangible Model*
 * Clément Mallet, *Publishing in journals. Some thoughts.*
